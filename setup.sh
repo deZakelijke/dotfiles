@@ -122,7 +122,9 @@ sudo install "$TMP_DIR/lazygit" /usr/local/bin
 # Copy neovim config
 printf "\nCopying neovim config...\n"
 rm -rf ~/.config/nvim
+# Clone over https (works before an SSH key is set up), but push over SSH
 git clone https://github.com/deZakelijke/kickstart.nvim.git ~/.config/nvim
+git -C ~/.config/nvim remote set-url --push origin git@github.com:deZakelijke/kickstart.nvim.git
 
 # Execute additionally passed setups
 for NAME in "${WITH[@]}"; do
