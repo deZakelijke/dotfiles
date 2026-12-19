@@ -15,7 +15,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 # The installer puts uv in ~/.local/bin, which may not be on PATH in this shell yet
 export PATH="$HOME/.local/bin:$PATH"
 
-uv python install 3.10
+uv python install 3.14
 
 # CLI tools, each in its own isolated environment
 uv tool install pre-commit
