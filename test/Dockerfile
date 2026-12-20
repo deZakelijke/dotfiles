@@ -1,6 +1,7 @@
-# Simulates a fresh Ubuntu 24.04 machine where only git has been installed.
+# Simulates a fresh Ubuntu machine (24.04 by default, override with --build-arg UBUNTU_VERSION=26.04) where only git has been installed.
 # Build from the repo root:  docker build -f test/Dockerfile -t dotfiles-test .
-FROM ubuntu:24.04
+ARG UBUNTU_VERSION=24.04
+FROM ubuntu:${UBUNTU_VERSION}
 
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y git sudo \

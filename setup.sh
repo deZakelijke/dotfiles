@@ -64,7 +64,8 @@ sudo apt update \
     libclang-dev \
     imagemagick \
     fd-find \
-    npm
+    npm \
+    python3-venv
 
 # Install latest version of Node.js
 printf "\nInstalling Node.js...\n"
